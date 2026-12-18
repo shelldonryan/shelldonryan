@@ -6,7 +6,7 @@
 
 ###
 
-<h4 align="left">🎓 I'm a Computer Science student with experience in:</h4>
+<h4 align="left">🎓 I'm a Computer Science with experience in:</h4>
 
 <ul align="left">
   <li>C# Web Development with <strong>Blazor</strong></li>
